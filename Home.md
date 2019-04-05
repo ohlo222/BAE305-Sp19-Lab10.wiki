@@ -1,4 +1,4 @@
-# Lab 10- 
+# Lab 10- Android Lab
 
 # By: Olivia Lohre and Chrissy Witt
 # Summary
