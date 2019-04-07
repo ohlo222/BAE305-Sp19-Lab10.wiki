@@ -9,13 +9,15 @@ The goal of this lab is to use MIT App Inventor to create a program that could b
 - Laptop with MIT App Inventor program emulator downloaded (aiStarter)
 
 # Assembly Procedures
+<img width="258" alt="lab10-emulator" src="https://user-images.githubusercontent.com/46691734/55690681-b6cbfe00-5962-11e9-8fb6-487ef4947885.PNG">
 
+<img width="393" alt="lab10- code" src="https://user-images.githubusercontent.com/46691734/55690684-c0edfc80-5962-11e9-903d-73fb151a29de.PNG">
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-What are your results?
+<img width="199" alt="Lab10-gamescreenshot" src="https://user-images.githubusercontent.com/46691734/55690640-22619b80-5962-11e9-90e5-8dafe68c2eb2.PNG">
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
