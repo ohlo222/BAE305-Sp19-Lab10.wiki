@@ -1,19 +1,16 @@
 # Lab 10- Android Lab
 
 # By: Olivia Lohre and Chrissy Witt
+
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The goal of this lab is to use MIT App Inventor to create a program that could be used on an Android device. The design process was fairly straightforward as it consisted of two parts: the screen and code. The program designed for this lab was a number guessing game app. Using a random number generator, the app allows the user to input a value from 1-10 and submitting it to be compared to the chosen number. In return, the app will either let them know if they are too high, too low or correct. If the user did not guess the right number, they are encouraged to input another value until the numbers match. Once the user has guessed correctly, they can play again with a new generated number. The target audience for this app is kids who are looking for an easy, fun game to play.
+
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+- Laptop with MIT App Inventor program emulator downloaded (aiStarter)
+
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
+
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
