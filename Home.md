@@ -9,7 +9,7 @@ The goal of this lab is to use MIT App Inventor to create a program that could b
 - Laptop with MIT App Inventor program emulator downloaded (aiStarter)
 
 # Assembly Procedures
-<img width="258" alt="lab10-emulator" src="https://user-images.githubusercontent.com/46691734/55690681-b6cbfe00-5962-11e9-8fb6-487ef4947885.PNG">
+<img width="258" alt="lab10-emulator" src="https://user-images.githubusercontent.com/46691734/55690681-b6cbfe00-5962-11e9-8fb6-487ef4947885.PNG">⋅⋅
 
 <img width="393" alt="lab10- code" src="https://user-images.githubusercontent.com/46691734/55690684-c0edfc80-5962-11e9-903d-73fb151a29de.PNG">
 
