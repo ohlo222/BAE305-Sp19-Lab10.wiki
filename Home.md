@@ -14,9 +14,12 @@ The goal of this lab is to use MIT App Inventor to create a program that could b
 <img width="393" alt="lab10- code" src="https://user-images.githubusercontent.com/46691734/55690684-c0edfc80-5962-11e9-903d-73fb151a29de.PNG">
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+-Laptop
+-MIT App Inventor program
+
 # Test Procedures
-How did you test the system to get your results
+At the beginning of our lab, our professor showed us a PowerPoint presentation explaining some of the features of the MIT App Inventor program and how to code on the program. 
+
 # Test Results
 <img width="199" alt="Lab10-gamescreenshot" src="https://user-images.githubusercontent.com/46691734/55690640-22619b80-5962-11e9-90e5-8dafe68c2eb2.PNG">
 # Discussion
