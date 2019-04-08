@@ -34,4 +34,4 @@ When played on the emulator, the following screen should appear, allowing the us
 <img width="199" alt="Lab10-gamescreenshot" src="https://user-images.githubusercontent.com/46691734/55690640-22619b80-5962-11e9-90e5-8dafe68c2eb2.PNG">
 
 # Discussion
-We made a couple of decisions based on our guessing game Application. We decided that the user would be given the option to automatically play again after winning, and if they chose to do so a new random number would then be generated. In addition, we chose to keep the game all on one screen instead of two for user simplicity.
+We made a couple of decisions based on our guessing game Application. We decided that the user would be given the option to automatically play again after winning, and if they chose to do so a new random number would then be generated. In addition, we chose to keep the game all on one screen instead of two for user simplicity. The final design can be viewed in the image provided under "Test Results".
