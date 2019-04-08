@@ -18,9 +18,10 @@ The goal of this lab is to use MIT App Inventor to create a program that could b
 -MIT App Inventor program
 
 # Test Procedures
-At the beginning of our lab, our professor showed us a PowerPoint presentation explaining some of the features of the MIT App Inventor program and how to code on the program. 
+At the beginning of our lab, our professor showed us a PowerPoint presentation explaining some of the features of the MIT App Inventor program and how to code on the program. Once the PowerPoint was over, we then downloaded the program and began developing ideas for our Application. Once we decided on our idea, we used a trial and error process to begin programming our Application until we finally got it to run the way we desired. 
 
 # Test Results
 <img width="199" alt="Lab10-gamescreenshot" src="https://user-images.githubusercontent.com/46691734/55690640-22619b80-5962-11e9-90e5-8dafe68c2eb2.PNG">
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+We made a couple of decisions based on our guessing game Application. We decided that the user would be given the option to automatically play again after winning, and if they chose to do so a new random number would then be generated. We also chose to keep the game all on one screen instead of two for user simplicity.
