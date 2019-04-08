@@ -9,13 +9,13 @@ The goal of this lab is to use MIT App Inventor to create a program that could b
 - Laptop with MIT App Inventor program emulator downloaded (aiStarter)
 
 # Assembly Procedures
+1) Add features to the home screen of the android on the app inventor. The user interfaces added were four labels (the fourth box can be left blank as it will come back later), two buttons, one text box and a horizontal features allowing more than one interfaces to be on the same line. The layout of the components can be viewed in the following image.
 <img width="258" alt="lab10-emulator" src="https://user-images.githubusercontent.com/46691734/55690681-b6cbfe00-5962-11e9-8fb6-487ef4947885.PNG">⋅⋅
 
 <img width="393" alt="lab10- code" src="https://user-images.githubusercontent.com/46691734/55690684-c0edfc80-5962-11e9-903d-73fb151a29de.PNG">
 
 # Test Equipment
--Laptop
--MIT App Inventor program
+- MIT App Inventor emulator
 
 # Test Procedures
 At the beginning of our lab, our professor showed us a PowerPoint presentation explaining some of the features of the MIT App Inventor program and how to code on the program. Once the PowerPoint was over, we then downloaded the program and began developing ideas for our Application. Once we decided on our idea, we used a trial and error process to begin programming our Application until we finally got it to run the way we desired. 
