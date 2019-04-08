@@ -22,6 +22,7 @@ At the beginning of our lab, our professor showed us a PowerPoint presentation e
 
 # Test Results
 <img width="199" alt="Lab10-gamescreenshot" src="https://user-images.githubusercontent.com/46691734/55690640-22619b80-5962-11e9-90e5-8dafe68c2eb2.PNG">
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 We made a couple of decisions based on our guessing game Application. We decided that the user would be given the option to automatically play again after winning, and if they chose to do so a new random number would then be generated. We also chose to keep the game all on one screen instead of two for user simplicity.
