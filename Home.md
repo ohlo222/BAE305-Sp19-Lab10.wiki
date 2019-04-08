@@ -25,7 +25,8 @@ The goal of this lab is to use MIT App Inventor to create a program that could b
 At the beginning of our lab, our professor showed us a PowerPoint presentation explaining some of the features of the MIT App Inventor program and how to code on the program. Once the PowerPoint was over, we then downloaded the program and began developing ideas for our Application. Once we decided on our idea, we used a trial and error process to begin programming our Application until we finally got it to run the way we desired. 
 
 # Test Results 
-When played on the emulator, the following screen should appear, allowing the user to play the game.
+When played on the emulator, the following screen should appear, allowing the user to play the game.⋅⋅
+
 <img width="199" alt="Lab10-gamescreenshot" src="https://user-images.githubusercontent.com/46691734/55690640-22619b80-5962-11e9-90e5-8dafe68c2eb2.PNG">
 
 # Discussion
